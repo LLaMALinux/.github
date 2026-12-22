@@ -18,8 +18,8 @@
 ## Who we are
 
 We make **LLaMA Linux**, a Linux distribution with a language model already in
-it. One command opens its desktop in a window on your Mac, and a chat window is
-already open on the model. The model's computation runs on your Mac's own GPU,
+it. With [Egg Run](https://eggrun.ai/download) installed, one command opens its
+desktop in a window on your Mac, and a chat window is already open on the model. The model's computation runs on your Mac's own GPU,
 from inside the egg. The egg sees none of your Mac's files unless you share a
 folder with it.
 
@@ -39,7 +39,12 @@ Networks Inc., and its recipe is released under the GPL-3.0.
 | [**ai**](https://github.com/LLaMALinux/ai) | LLaMA Linux: the recipe for the egg and its configuration. `egg run egg/ai` runs the published egg; `egg build --egg ai .` builds it from the recipe. |
 | [**assets**](https://github.com/LLaMALinux/assets) | The mark, the banners and the colours, with the script that draws them. |
 
-## One command
+## Run it
+
+1. Install [Egg Run](https://eggrun.ai/download), the Mac app that runs eggs
+   (Apple silicon, version 0.7.7 or later). Its installer also puts the `egg`
+   command in your terminal.
+2. Then one command:
 
 ```
 egg run egg/ai
