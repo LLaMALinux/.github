@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="LLaMA Linux: a llama looking out of a cracked golden egg">
 <defs>
 <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2a3e"/><stop offset="0.5" stop-color="#1a1f35"/><stop offset="1" stop-color="#0f1428"/></linearGradient>
-<radialGradient id="warm" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#f5b81e" stop-opacity="0.42"/><stop offset="1" stop-color="#f5b81e" stop-opacity="0"/></radialGradient>
 <clipPath id="round"><rect width="512" height="512" rx="112"/></clipPath>
 </defs>
 <g clip-path="url(#round)">
 <rect width="512" height="512" fill="url(#tile)"/>
-<ellipse cx="256" cy="250" rx="300" ry="290" fill="url(#warm)"/>
 <path d="M92,130 Q92,150 112,150 Q92,150 92,170 Q92,150 72,150 Q92,150 92,130 Z" fill="#fbd14d"/>
 <path d="M424,212 Q424,226 438,226 Q424,226 424,240 Q424,226 410,226 Q424,226 424,212 Z" fill="#fde7a8"/>
 <path d="M408,95 Q408,104 417,104 Q408,104 408,113 Q408,104 399,104 Q408,104 408,95 Z" fill="#fbd14d"/>
